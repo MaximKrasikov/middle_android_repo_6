@@ -40,6 +40,7 @@ dependencies {
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.room.runtime)
     implementation(libs.androidx.room.ktx)
+    implementation(libs.transport.runtime)
     kapt(libs.androidx.room.compiler)
     implementation(libs.dagger)
     kapt(libs.dagger.compiler)
